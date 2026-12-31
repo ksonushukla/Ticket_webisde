@@ -27,7 +27,7 @@ pyjokes==0.8.3
 PyJWT==2.15.0
 pypiwin32==223
 pyttsx3==2.99
-pywin32==312
+# pywin32==312
 PyYAML==6.0.3
 pyyml==0.0.2
 requests==2.34.2
