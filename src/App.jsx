@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 
-const API = "http://127.0.0.1:8000/api";
+const API = "https://ticket-webisde-3.onrender.com/api";
 const rs = (n) => "Rs " + Number(n).toLocaleString("en-IN");
 const EMPTY = { passenger_name: "", mobile: "", from_city: "", to_city: "", travel_date: "", travel_time: "",
   seat_number: "", price: "", payment_method: "Cash", payment_status: "Paid" };
