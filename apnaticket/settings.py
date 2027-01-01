@@ -2,8 +2,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "dev-only-change-me"
-DEBUG = True  # local use only
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+DEBUG = False  # local use only
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "ticket-webisde-3.onrender.com"]
 INSTALLED_APPS = ["corsheaders", "rest_framework", "tickets"]
 MIDDLEWARE = ["corsheaders.middleware.CorsMiddleware", "django.middleware.common.CommonMiddleware"]
 ROOT_URLCONF = "apnaticket.urls"
